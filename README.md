@@ -1,4 +1,4 @@
-<img src="banner.png" width="100%" alt="Ajay Bawane GitHub Banner">
+<img src="Bnr.png" width="100%" alt="Ajay Bawane GitHub Banner">
 </> Hi, I'm Ajay Bawane 👋
 
 Python Developer | Data Science 
