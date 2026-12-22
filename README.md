@@ -7,4 +7,4 @@ Python Developer | Data Science
 
 💻 Python | SQL | NumPy | Pandas | Power BI
 
-🚀 Building projects and learning new technologies.
+🚀  Learning, Building & Growing in IT | Exploring New Technologies | Open to Projects & Collaboration.
