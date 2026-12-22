@@ -1,6 +1,6 @@
 <img src="Bnr.png" width="100%" alt="Ajay Bawane GitHub Banner">
 
-</> Hi, I'm Ajay Bawane 👋
+Hi, I'm Ajay Bawane 👋
 <br>
 Data Analyst | Python Developer<br>
 🎓 B.Tech Computer Science Engineering<br>
